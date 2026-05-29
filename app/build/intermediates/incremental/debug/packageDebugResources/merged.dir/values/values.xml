@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categorias">
+        <item>Alumbrado</item>
+        <item>Aseo</item>
+        <item>Seguridad</item>
+        <item>Servicios públicos</item>
+        <item>Vías</item>
+        <item>Otro</item>
+    </string-array>
+    <string-array name="filtros_estado">
+        <item>Todos</item>
+        <item>Abiertos</item>
+        <item>En proceso</item>
+        <item>Cerrados</item>
+    </string-array>
+    <string-array name="notificaciones">
+        <item>Activas</item>
+        <item>Silenciosas</item>
+        <item>Desactivadas</item>
+    </string-array>
+    <string-array name="prioridades">
+        <item>Baja</item>
+        <item>Media</item>
+        <item>Alta</item>
+    </string-array>
+    <string-array name="temas">
+        <item>Sistema</item>
+        <item>Claro</item>
+        <item>Oscuro</item>
+    </string-array>
+    <color name="background">#F0F4FF</color>
+    <color name="black">#FF000000</color>
+    <color name="danger">#dc2626</color>
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#0f4bd8</color>
+    <color name="primary_light">#EEF3FB</color>
+    <color name="success">#16a34a</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_main">#182230</color>
+    <color name="text_muted">#64748b</color>
+    <color name="warning">#f59e0b</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Nodo Cívico</string>
+    <style name="Theme.NodoCivico" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/primary</item>
+        <item name="colorSecondaryVariant">@color/primary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+    <style name="Theme.NodoCivico.Splash" parent="Theme.NodoCivico">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

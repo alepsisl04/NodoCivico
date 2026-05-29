@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nodo Cívico</string>
+
+    <!-- Categorías -->
+    <string-array name="categorias">
+        <item>Alumbrado</item>
+        <item>Aseo</item>
+        <item>Seguridad</item>
+        <item>Servicios públicos</item>
+        <item>Vías</item>
+        <item>Otro</item>
+    </string-array>
+
+    <!-- Prioridades -->
+    <string-array name="prioridades">
+        <item>Baja</item>
+        <item>Media</item>
+        <item>Alta</item>
+    </string-array>
+
+    <!-- Temas -->
+    <string-array name="temas">
+        <item>Sistema</item>
+        <item>Claro</item>
+        <item>Oscuro</item>
+    </string-array>
+
+    <!-- Notificaciones -->
+    <string-array name="notificaciones">
+        <item>Activas</item>
+        <item>Silenciosas</item>
+        <item>Desactivadas</item>
+    </string-array>
+
+    <!-- Filtros estado -->
+    <string-array name="filtros_estado">
+        <item>Todos</item>
+        <item>Abiertos</item>
+        <item>En proceso</item>
+        <item>Cerrados</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_icon_reporte.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_icon_reporte.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_reportes.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_reportes.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_detalle.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_detalle.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_activity_main.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_activity_splash.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_item_reporte.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/item_reporte.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_home.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_ajustes.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_ajustes.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_badge.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_bg_spinner.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/bg_spinner.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/layout_fragment_nuevo_reporte.xml.flat",
+        "source": "com.nodocivico.app-main-49:/layout/fragment_nuevo_reporte.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.nodocivico.app-main-49:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/navigation_nav_graph.xml.flat",
+        "source": "com.nodocivico.app-main-49:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.nodocivico.app-main-49:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.nodocivico.app-merged_res-47:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.nodocivico.app-main-49:/mipmap-xxhdpi/ic_launcher_round.png"
+    }
+]
